@@ -1,0 +1,44 @@
+.body {
+    background-color: rgb(221, 110, 6);
+}
+ .menu{
+    color: rgb(255, 251, 0);
+    text-decoration: none;
+    padding: 10px;
+    margin: 25px;
+    background-color: rgb(25, 0, 255);
+    border-radius: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.div1 {
+    display: flex;
+    justify-content: center;
+}
+
+.imagem1 {
+    width: 650px;
+    height: 450px;
+    border: 4px solid rgb(25, 0, 255);
+    border-radius: 10px;
+}
+.p1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    background-color: rgb(54, 67, 255);
+    border: 3px solid rgb(255, 255, 0);
+    border-radius: 10px;
+    padding: 30px;
+    margin: 35px;
+
+}
+.navegação{
+    justify-content: center;
+    display: flex;
+}
+h2{
+    color: rgb(255, 217, 0);
+}
+.banco{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(47, 61, 255);
+}
